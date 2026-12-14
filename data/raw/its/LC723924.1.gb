@@ -1,0 +1,63 @@
+LOCUS       LC723924                1036 bp    DNA     linear   INV 25-DEC-2024
+DEFINITION  Leishmania infantum VAL6-1-2021 genes for 18S rRNA, ITS1, 5.8S
+            rRNA, ITS2, 28S rRNA.
+ACCESSION   LC723924
+VERSION     LC723924.1
+KEYWORDS    .
+SOURCE      Leishmania infantum
+  ORGANISM  Leishmania infantum
+            Eukaryota; Discoba; Euglenozoa; Kinetoplastea; Metakinetoplastina;
+            Trypanosomatida; Trypanosomatidae; Leishmaniinae; Leishmania.
+REFERENCE   1
+  AUTHORS   Jimenez,M., Gonzalez,E., Diazreganon,R., Iriso,A. and Molina,R.
+  TITLE     Isolation and characterization of trypanosomatids from Phlebotomus
+            perniciosus and Sergentomyia minuta collected in the northeast
+            Madrid municipality, Spain
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 1036)
+  AUTHORS   Jimenez,M., Gonzalez,E. and Molina,R.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (20-AUG-2022) Contact:Maribel Jimenez Center for
+            Microbiology-Health Institute Carlos III, Medical Entomology;
+            Carretera de Pozuelo-Majadahonda, km 2.2, Majadahonda, Madrid
+            28220, Spain URL :https://www.isciii.es
+FEATURES             Location/Qualifiers
+     source          1..1036
+                     /organism="Leishmania infantum"
+                     /mol_type="genomic DNA"
+                     /isolate="VAL6-1-2021"
+                     /host="Phlebotomus perniciosus"
+                     /db_xref="taxon:5671"
+                     /geo_loc_name="Spain: Valdebebas, Madrid"
+                     /collection_date="2021-07-08"
+     rRNA            <1..11
+                     /product="18S ribosomal RNA"
+     misc_RNA        12..243
+                     /product="internal transcribed spacer 1"
+     rRNA            244..412
+                     /product="5.8S ribosomal RNA"
+     misc_RNA        413..1022
+                     /product="internal transcribed spacer 2"
+     rRNA            1023..>1036
+                     /product="28S ribosomal RNA"
+ORIGIN      
+        1 ctggatcatt ttccgatgat tacacccaaa aaacatatac aactcgggga gacctatgta
+       61 tatatatgta ggcctttccc acatacacag caaagttttg tactcaaaat ttgcagtaaa
+      121 aaaaaggccg atcgacgtta taacgcaccg cctatacaaa agcaaaaatg tccgtttata
+      181 caaaaaatat acggcgtttc ggtttttggc ggggtgggtg cgtgtgtgga taacggctca
+      241 cataacgtgt cgcgatggat gacttggctt cctatttcgt tgaagaacgc agtaaagtgc
+      301 gataagtggt atcaattgca gaatcattca attaccgaat ctttgaacgc aaacggcgca
+      361 tgggagaagc tctattgtgt catccccgtg catgccatat tctcagtgtc gaacaaaaaa
+      421 caacacgccg cctcctctct tctgcacata tatatatatt ataccataca cagtatatat
+      481 aattatgtgt tggaagccaa gaggaggcgt gtgtttgtgt tgtgcgcata ttatatgtat
+      541 atatgctgtg tgcacacgta gacaagttag agttggacaa atacacacat gcactctctt
+      601 ttgtgtgggt gcgcgcgtgg aaactcctct ctggtgcttg caaagcagtc tttttctctt
+      661 tctctttttc tctctccatt ctctcctctc ttttttcatc aaaaaggggg gagagaaaaa
+      721 gagagaggag ggggtcgagg gagagaggct gtgaccagga ttattaaaca aaaaaccaaa
+      781 acgagaattc aacttcgcgt tggccatttt ttgcttaatg gggggaggtg ggtgtgggtg
+      841 gtgtgtggct ctctctctgt gtggtatata tatatgtata ttagaagtag gttgtgtgtg
+      901 tgtgtatgtg ttttacacat atatatatcc gcgccctcac tctctcatat ataatttata
+      961 tgtacgcaca gagaaaaaag agaggcgctc tcttttcccc ccacccccga caacctttgt
+     1021 ttacagacct gagtgt
+//
+

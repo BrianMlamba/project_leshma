@@ -1,0 +1,63 @@
+LOCUS       AJ272383                1102 bp    DNA     linear   INV 18-FEB-2000
+DEFINITION  Leishmania major 5.8S rRNA gene, internal transcribed spacer 1
+            (ITS1) and internal transcribed spacer 2 (ITS2), strain Vin.
+ACCESSION   AJ272383
+VERSION     AJ272383.1
+KEYWORDS    5.8S ribosomal RNA; 5.8S rRNA gene; internal transcribed spacer 1;
+            internal transcribed spacer 2; ITS1; ITS2.
+SOURCE      Leishmania major
+  ORGANISM  Leishmania major
+            Eukaryota; Discoba; Euglenozoa; Kinetoplastea; Metakinetoplastina;
+            Trypanosomatida; Trypanosomatidae; Leishmaniinae; Leishmania.
+REFERENCE   1
+  AUTHORS   Chendrik,A.G., Strelkova,M.V., El Fari,M., Presber,W. and
+            Schoenian,G.
+  TITLE     Inter- and intraspecies variation detected among sympatric and
+            allopatric strains of Leishmania turanica, L. major and L. gerbilli
+            circulating in Central Asia
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 1102)
+  AUTHORS   Chendrik,A.G.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (17-FEB-2000) Chendrik A.G., Parasitology, Institute of
+            Microbiology and Hygiene, Charite, Dorotheenstr. 96, Berlin, 10117,
+            GERMANY
+FEATURES             Location/Qualifiers
+     source          1..1102
+                     /organism="Leishmania major"
+                     /mol_type="genomic DNA"
+                     /strain="Vin"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:5664"
+                     /geo_loc_name="Turkmenistan"
+     misc_feature    1..254
+                     /note="internal transcribed spacer 1, ITS1"
+     gene            255..424
+                     /gene="5.8S rRNA"
+     rRNA            255..424
+                     /gene="5.8S rRNA"
+                     /product="5.8S ribosomal RNA"
+     misc_feature    425..1102
+                     /note="internal transcribed spacer 2, ITS2"
+ORIGIN      
+        1 ccgatgatta caccccaaaa aacatataca actcggggag gcttattcta tatatatata
+       61 gtataggctt ttcccacata cacagcaaac ttttatactc aaaatttgca gtaaaaaagg
+      121 ccgatcgacg ttgtagaacg caccgcctat acacaaaagc aaaaatgtcc gtttatacaa
+      181 aaaaatagac ggcgtttcgg tttttggcgg gagggagaga gaggggggtg cgtgcgcgtg
+      241 gataacggct cactaacgtg tcgcgatgga tgacttggct tcctatttcg ttgaagaacg
+      301 cagtaaagtg cgataagtgg tatcaattcg agaatcattc aattaccgaa tctttgaacg
+      361 caaacggcgc atgggagaag ctctattgtg tcatccccgt gcatgccata ttctcagtgt
+      421 cgaacaaaaa acaacacgcc gcctcctctc ttctgcatat atttatatat atacaatata
+      481 taatatatgt gtggaagcca agaggaggcg tgtgtttgtg ttgtgcccat atatatatat
+      541 atgtgtgtgc acacgtagac aagtcagagt tggacaaata cacacgcgtg tgcactctct
+      601 tttgtgtgcg tgcgcgcgtg gaaactcctc tctggtgctt gcaaaaagca gtctttccct
+      661 ttctccttct cctttctctt tctctctcca ttctctcctc tctttttttc atcaaaaagg
+      721 ggggagagaa aaagagggag aagaagacac gcgggagtcg cgagggagag agaggctgtg
+      781 attaggatta ttaaacaaaa aaccaaaacg agaattcaac ttcgcgttgg ccattttttg
+      841 cttaatgggg ggtgggtggt gtgtgtgtgg tggctctctc tctctgtatg tgtggtatat
+      901 atatatatgt atatatatgt atatatatgt atgttagagg taggtgtgtg tgtgtgcgtg
+      961 tatgtgtttt gcacatatat gtatatccgc gccctcactc tctcattata atatacacta
+     1021 tacatatata tatgcatgca cagggaaaaa agagagggtt ctctactccc ccacaaaaca
+     1081 caccccccga caacctttgt tt
+//
+

@@ -1,0 +1,3 @@
+Reference,Query,Seq_Type,Ref_Position,Qry_Position,Ref_Char,Qry_Char,Change_Type,Alignment_Score
+L. donovani hsp70 (MN728785),L. infantum hsp70 (LN907838),NT,370,370,C,T,substitution,2484.0
+L. donovani hsp70 (MN728785),L. infantum hsp70 (LN907838),NT,492,492,Y,C,substitution,2484.0

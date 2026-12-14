@@ -1,0 +1,52 @@
+LOCUS       PV557381                1060 bp    DNA     linear   INV 29-APR-2025
+DEFINITION  Leishmania donovani isolate GSA-009 internal transcribed spacer 1,
+            partial sequence; 5.8S ribosomal RNA gene, complete sequence; and
+            internal transcribed spacer 2, partial sequence.
+ACCESSION   PV557381
+VERSION     PV557381.1
+KEYWORDS    .
+SOURCE      Leishmania donovani
+  ORGANISM  Leishmania donovani
+            Eukaryota; Discoba; Euglenozoa; Kinetoplastea; Metakinetoplastina;
+            Trypanosomatida; Trypanosomatidae; Leishmaniinae; Leishmania.
+REFERENCE   1  (bases 1 to 1060)
+  AUTHORS   Omwenga,V., Kimita,G., Masakhwe,C. and Waitumbi,J.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (23-APR-2025) Basic Science Laboratory, WRAIR-Africa,
+            P.O. Box 54, Kisumu, Please Select 40100, Kenya
+COMMENT     ##Assembly-Data-START##
+            Assembly Method       :: ngs_mapper v. 1.5
+            Sequencing Technology :: Illumina
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..1060
+                     /organism="Leishmania donovani"
+                     /mol_type="genomic DNA"
+                     /isolate="GSA-009"
+                     /db_xref="taxon:5661"
+                     /geo_loc_name="Kenya: Garissa"
+                     /collection_date="2019-09-05"
+     misc_RNA        <1..>1060
+                     /note="contains internal transcribed spacer 1, 5.8S
+                     ribosomal RNA, and internal transcribed spacer 2"
+ORIGIN      
+        1 ctggatcatt ttccgatgat tacaccaaaa aaaacatata caactcgggg agacctatgt
+       61 atatatatat gtaggccttt cccacataca cagcaaagtt ttgtactcaa aatttgcagt
+      121 aaaaaaaggc cgatcgacgt tataacgcac cgcctataca aaagcaaaaa tgtccgttta
+      181 tacaaaaaat atacggcgtt tcggtttttg gcggggtggg tgcgtgtgtg gataacggct
+      241 cacataacgt gtcgcgatgg atgacttggc ttcctatttc gttgaagaac gcagtaaagt
+      301 gcgataagtg gtaaagtgcg ataagtggta tcaattgcag aatcattcaa ttaccgaatc
+      361 tttgaacgca aacggcgcat gggagaagct ctattgtgtc atccccgtgc atgccatatt
+      421 ctcagtgtcg aacaaaaaac aacacgccgc ctcctctctt ctgcacatat atatatatat
+      481 tataccatac acagtatata tataattatg tgttggaagc caagaggagg cgtgtgtttg
+      541 tgttgtgcgc atattatatg tatatatgct gtgtgcacac gtagacaagt tagagttgga
+      601 caaatacaca catgcactct cttttgtgtg ggtgcgcgcg tggaaacycc tctctggtgc
+      661 ttgcaaagca gtctttttct ctttctcttt ttctctctcc attctctcct ctcttttttc
+      721 atcaaaaagg ggggagagaa aaagagagag gaggtggtcg agggrgagag gctgtgacca
+      781 ggattattaa acaaaaaacc aaaacgagaa ttcaacttcg cgttggccat tttttgctta
+      841 atggggggag gtgggtgtgg gtggtgtgtg gctctctctc tgtgtggtat atatatatgt
+      901 atattagaag taggttgtgt gtgtgtgtat gtgttttaca catatatata tccgcgccct
+      961 cactctctca tatataattt atatgtacgc acagagaaaa aagagaggcg ctctcttttc
+     1021 cccccacccc ccgacaacct ttgtttacag acctgagtgt
+//
+

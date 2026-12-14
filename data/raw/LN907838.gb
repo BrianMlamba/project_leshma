@@ -1,0 +1,77 @@
+LOCUS       LN907838                1245 bp    DNA     linear   INV 13-DEC-2016
+DEFINITION  Leishmania infantum partial hsp70 gene for heat-shock protein 70
+            kDa, strain MHOM/FR/78/LEM75.
+ACCESSION   LN907838
+VERSION     LN907838.1
+KEYWORDS    .
+SOURCE      Leishmania infantum
+  ORGANISM  Leishmania infantum
+            Eukaryota; Discoba; Euglenozoa; Kinetoplastea; Metakinetoplastina;
+            Trypanosomatida; Trypanosomatidae; Leishmaniinae; Leishmania.
+REFERENCE   1
+  AUTHORS   Van der Auwera,G., Bart,A., Chicharro,C., Cortes,S., Davidsson,L.,
+            Di Muccio,T., Dujardin,J.C., Felger,I., Paglia,M.G., Grimm,F.,
+            Harms,G., Jaffe,C.L., Manser,M., Ravel,C., Robert-Gangneux,F.,
+            Roelfsema,J., Toz,S., Verweij,J.J. and Chiodini,P.
+  TITLE     Comparison of Leishmania typing results obtained from 16 European
+            clinical laboratories in 2014
+  JOURNAL   Euro Surveill. 21 (49) (2016) In press
+  REMARK    DOI: 10.2807/1560-7917.ES.2016.21.49.30418
+REFERENCE   2  (bases 1 to 1245)
+  AUTHORS   Van der Auwera,G.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (13-NOV-2015) Institute of Tropical Medicine Antwerp,
+            Parasitology, Nationalestraat 155, 2000 Antwerpen, 2000, BELGIUM
+FEATURES             Location/Qualifiers
+     source          1..1245
+                     /organism="Leishmania infantum"
+                     /mol_type="genomic DNA"
+                     /strain="MHOM/FR/78/LEM75"
+                     /host="Homo sapiens"
+                     /culture_collection="MM<FRA>:LEM0075"
+                     /db_xref="taxon:5671"
+                     /chromosome="28"
+                     /geo_loc_name="France"
+                     /collection_date="1978"
+                     /PCR_primers="fwd_name: HSP70-F25, fwd_seq:
+                     ggacgccggcacgattkct, rev_name: HSP70-R1310, rev_seq:
+                     cctggttgttgttcagccactc"
+     gene            <1..>1245
+                     /gene="hsp70"
+     CDS             <1..>1245
+                     /gene="hsp70"
+                     /codon_start=1
+                     /product="heat-shock protein 70 kDa"
+                     /protein_id="CUU33653.1"
+                     /translation="GLEVLRIINEPTAAAIAYGLDKGDDGKERNVLIFDLGGGTFDVT
+                     LLTIDGGIFEVKATNGDTHLGGEDFDNRLVTFFTEEFKRKNKGKNLASSHRALRRLRT
+                     ACERAKRTLSSATQATIEIDALFENVDFQATITRARFEELCGDLFRSTIQPVERVLQD
+                     AKMDKRSVHDVVLVGGSTRIPKVQSLVSDFFGGKELNKSINPDEAVAYGAAVQAFILT
+                     GGKSKQTEGLLLLDVTPLTLGIETAGGVMTALIKRNTTIPTKKSQIFSTYADNQPGVH
+                     IQVFEGERAMTKDCHLLGTFDLSGIPPAPRGVPQIEVTFDLDANGILNVSAEEKGTGK
+                     RNQITITNDKGRLSKDEIERMVNDAMKYEADDRAQRDRVEAKNGLENYAYSMKNTLGD
+                     SNVSGKLDDSDKATLNKEIDVTL"
+ORIGIN      
+        1 ggcctggagg tgctgcgcat catcaacgag ccgacggcgg cggccatcgc gtacggcctg
+       61 gacaagggcg acgacggcaa ggagcgcaac gtgctgatct tcgaccttgg cggcggcacg
+      121 ttcgatgtga cgctgttgac gatcgacggc ggcatcttcg aggtgaaggc gacgaacggc
+      181 gacacgcacc ttggcggcga ggacttcgac aaccgcctcg tcacgttctt caccgaggag
+      241 ttcaagcgca agaacaaggg taagaacctg gcgtcgagcc accgcgcgct gcgccgtctg
+      301 cgcacggcgt gcgagcgcgc gaagcgcacg ctgtcgtccg cgacgcaggc gacgatcgag
+      361 atcgacgcgt tgttcgagaa cgttgacttt caggccacca tcacgcgcgc gcgcttcgag
+      421 gagctgtgcg gcgacctgtt ccgcagcacg atccagccgg tggagcgcgt gctgcaggac
+      481 gcgaagatgg acaagcgctc cgtgcacgac gtggtgctgg tgggcgggtc aacgcgcatc
+      541 ccgaaggtgc agtccctcgt gtcggacttc ttcggcggca aggagctgaa caagagcatc
+      601 aaccccgacg aggctgtcgc gtacggcgcg gcggtgcagg ccttcatcct gacgggcggc
+      661 aagagcaagc agacggaggg cctgctgctg ctggacgtga cgccgctgac gctgggcatc
+      721 gagacggccg gcggcgtgat gacggcgctg atcaagcgca acacgacgat tccgaccaag
+      781 aagagccaga tcttctcgac gtacgcggac aaccagcccg gcgtgcacat ccaggtcttc
+      841 gagggcgagc gcgcgatgac gaaggactgc cacctgctgg gcacgttcga cctgtccggc
+      901 atcccgccgg cgccgcgcgg tgtgccgcag atcgaggtga cgttcgacct ggacgcaaac
+      961 ggcatcctga acgtgtccgc ggaggagaag ggcaccggca agcgcaacca gatcaccatc
+     1021 accaacgaca agggccggct gagcaaggac gagatcgagc gcatggtgaa cgacgcgatg
+     1081 aagtacgagg cggacgacag ggcgcagcgc gaccgcgtgg aggcaaagaa cggcctggag
+     1141 aactacgcgt actcgatgaa gaacacgctc ggcgactcga acgtgtccgg caagctggac
+     1201 gatagcgaca aggccacgct gaacaaggag atcgacgtga cgctg
+//
+
